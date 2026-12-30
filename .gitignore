@@ -1,14 +1,70 @@
+# =========================
 # Secrets
+# =========================
 .env
+.env.*
+!.env.example
 
-# Virtual environments
+# =========================
+# Virtual Environments
+# =========================
 .venv/
 venv/
+env/
+ENV/
 
-# Editor settings
+# =========================
+# Python Cache
+# =========================
+__pycache__/
+*.py[codz]
+*$py.class
+*.so
+
+# =========================
+# Build & Distribution
+# =========================
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+*.manifest
+
+# =========================
+# PyInstaller
+# =========================
+# Keep .spec files tracked because they describe reproducible builds.
+# Do not ignore *.spec
+
+# =========================
+# IDE Settings
+# =========================
 .vscode/
 .idea/
 
-# Python cache
-__pycache__/
-*.pyc
+# =========================
+# Testing & Coverage
+# =========================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# =========================
+# Logs & Temporary Files
+# =========================
+*.log
+tempCodeRunnerFile.py
+.cache/
+
+# =========================
+# Other Python Tools
+# =========================
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.pytype/
+.dmypy.json
