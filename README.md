@@ -40,22 +40,6 @@ Supported Platforms: Windows 10 / Windows 11
 - PyInstaller — Packaging the application into a Windows executable.
 - Git & GitHub — Version control and project hosting.
 
----
-
-📂 Project Structure
-
-StudyMateAI/
-│
-├── app/
-├── config/
-├── services/
-├── tests/
-├── ui/
-│
-├── main.py
-├── requirements.txt
-├── .gitignore
-└── README.md
 
 ---
 
